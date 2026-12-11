@@ -1,19 +1,19 @@
 {% set name = "clickhouse" %}
-{% set version = "26.6.8.7" %}
+{% set version = "26.8.61.11" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}.memfault1
 
 source:
-  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-stable/clickhouse-macos # [osx and x86_64]
-    sha256: 4ed6fb2979b32fe2079cdb4f51531f2d00cde6b3c54b5a59b35d648d3b9e1936 # [osx and x86_64]
-  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-stable/clickhouse-macos-aarch64 # [osx and arm64]
-    sha256: 64bcc71467e41b6a19eb3b8ac340574f0c4602a0fb2857e6997de2414ec3138b # [osx and arm64]
-  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-stable/clickhouse-common-static-{{ version }}-amd64.tgz # [linux and x86_64]
-    sha256: 6168c22de4bd5c173b061be519e5e3bcf16034fc92bc9852fed1f22b67bb12c5 # [linux and x86_64]
-  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-stable/clickhouse-common-static-{{ version }}-arm64.tgz # [linux and aarch64]
-    sha256: 7a615bcafdddacd6a33a570ed1a0d31446cb1eee2b34fc1076933efed0423e3b # [linux and aarch64]
+  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-lts/clickhouse-macos # [osx and x86_64]
+    sha256: 675816124191fd0ea75b41e90dbf5aaeec8f13426573db08fa1f623c97c7e04e # [osx and x86_64]
+  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-lts/clickhouse-macos-aarch64 # [osx and arm64]
+    sha256: 8764920ed18862124cb5bc75df5cd94a9c81979ebb9d8d9b0cfb4a30c2445084 # [osx and arm64]
+  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-lts/clickhouse-common-static-{{ version }}-amd64.tgz # [linux and x86_64]
+    sha256: a16d16dba50322811316844a1c0ea5886b3061908cd9a74dfa2a35ef257fe1d4 # [linux and x86_64]
+  - url: https://github.com/ClickHouse/ClickHouse/releases/download/v{{ version }}-lts/clickhouse-common-static-{{ version }}-arm64.tgz # [linux and aarch64]
+    sha256: 87ac4a034e045922ee3065e59482fb96f9c411fc73727913b5c31d6f30e2692b # [linux and aarch64]
 
 build:
   number: 0
